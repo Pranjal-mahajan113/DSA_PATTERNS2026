@@ -10,4 +10,5 @@ function maximumSubarraySum(arr,k){
    maxsum=sum;
    
 } 
+let num=[1,2,4]
 console.log(maximumSubarraySum)
